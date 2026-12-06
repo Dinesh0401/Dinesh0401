@@ -1,8 +1,4 @@
- <h1 align="center">Ich bin Student an einer weniger bekannten Hochschule 👨‍💻</h1>
-
-
-# Hi there, I am Dinesh <img src="https://github.githubassets.com/images/mona-whisper.gif" width="70" height="70" />
-
+# Hallo, ich bin Dinesh! <img src="https://github.githubassets.com/images/mona-whisper.gif" width="70" height="70" />
 ## About Me 👽
 
 I'm a final-year Computer Science and Business Systems undergraduate at **Knowledge Institute of Technology, Anna University.**
