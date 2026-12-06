@@ -25,8 +25,3 @@ I build research-driven AI projects across recommendation systems, multilingual 
 💬 Talking about AI on [Threads](https://www.threads.com/@failurecases)
 
 **Learn. Build. Fail. Evolve.**
-
-
-<div align="center">
-  <img src="https://github.com/user-attachments/assets/db1f70a4-c525-4e6f-b55e-ac8fe4e991b8" alt="Mario Pixel Animation" width="100%" />
-</div>
