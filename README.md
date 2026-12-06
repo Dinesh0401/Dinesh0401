@@ -27,12 +27,6 @@ I build research-driven AI projects across recommendation systems, multilingual 
 **Learn. Build. Fail. Evolve.**
 
 
----
-
-<p align="center"> 
-<b>Building reliable data and AI systems — one pipeline at a time.</b>
-</p>
-
 <div align="center">
-<img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" alt="Bottom Line" width="100%" />
+  <img src="https://github.com/user-attachments/assets/db1f70a4-c525-4e6f-b55e-ac8fe4e991b8" alt="Mario Pixel Animation" width="100%" />
 </div>
