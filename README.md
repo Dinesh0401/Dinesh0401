@@ -17,7 +17,7 @@ I build research-driven AI projects across recommendation systems, multilingual 
 
 🔍 [Explore my repositories](https://github.com/Dinesh0401?tab=repositories)
 
-## How to reach me
+## How to reach me 
 
 📝 Writing on [Medium](https://medium.com/@dineshsj)  
 🤝 Connecting on [LinkedIn](https://www.linkedin.com/in/dinesh-s-j-780340285)  
