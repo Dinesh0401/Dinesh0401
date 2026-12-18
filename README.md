@@ -19,9 +19,9 @@ I build research-driven AI projects across recommendation systems, multilingual 
 
 ## How to reach me 
 
-📝 Writing on [Medium](https://medium.com/@dineshsj)  
-🤝 Connecting on [LinkedIn](https://www.linkedin.com/in/dinesh-s-j-780340285)  
-🎥 Sharing projects on [YouTube](https://youtu.be/pfFuNSo6OwU)  
-💬 Talking about AI on [Threads](https://www.threads.com/@failurecases)
+📝 Writing on  [Medium](https://medium.com/@dineshsj)  
+🤝 Connecting on  [LinkedIn](https://www.linkedin.com/in/dinesh-s-j-780340285)  
+🎥 Sharing projects on  [YouTube](https://youtu.be/pfFuNSo6OwU)  
+💬 Talking about AI on  [Threads](https://www.threads.com/@failurecases)
 
 **Learn. Build. Fail. Evolve.**
